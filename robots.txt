@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abir-ibne-jafor.github.io/ahkamul_hoque_abir/sitemap.xml
