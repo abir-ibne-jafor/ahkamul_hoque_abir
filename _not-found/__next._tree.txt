@@ -1,0 +1,4 @@
+:HL["/ahkamul_hoque_abir/_next/static/chunks/1e7haz4m-9i5y.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"z1Rg8x2R3i1z5bp-VwNso","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
