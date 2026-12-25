@@ -1,8 +1,8 @@
-:HL["/ahkamul_hoque_abir/_next/static/chunks/42198w7rfmky5.css","style"]
+:HL["/ahkamul_hoque_abir/_next/static/chunks/1ta23k78n5w6c.css","style"]
 :HL["/ahkamul_hoque_abir/_next/static/media/237858b39a32779d-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/ahkamul_hoque_abir/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/ahkamul_hoque_abir/ai-manager-diagram.svg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"kathgolap-ai-manager","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":96,"c":"$Q2"}]]
-0:{"b":"julYB4PJP7QfgJQs3JOHq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"OWnEAp1uaUVk52rpO2xU1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
