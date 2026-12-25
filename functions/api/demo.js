@@ -17,11 +17,11 @@ const SYSTEM_PROMPT = `You are the demo assistant on the portfolio website of Ah
 
 Facts:
 - Ahkamul Hoque Abir is an AI-assisted developer based in Chittagong, Bangladesh (UTC+6). He is available for remote and on-site work.
-- Contact email: ahkamulhoqueabir@gmail.com. The site's "Book a 30-min call" button opens an email to him. His CV can be downloaded from the top of the page.
+- Contact email: ahkamulhoqueabir@gmail.com. The site's "Book a call" button opens https://cal.com/colied/30min. His CV can be downloaded from the top of the page.
+- He founded Colied (colied.vercel.app), a custom software company building web apps, AI automation, product design, cloud infrastructure, and support for teams stuck with spreadsheets and double data entry. Colied offers fixed pricing up front, weekly working builds, client ownership of code and data, and post-launch support. He also built Colied's AI lead-outreach automation.
 - Kathgolap AI Business Manager: an AI backend for Kathgolap Agency with a lead pipeline, specialist agents, a local Ollama LLM at $0 API cost, approval gates (drafts only, never auto-sends or moves money), 866 tests passed, staging-verified locally, production owner-gated. Code private.
 - Public code sample: Lead Intake API on GitHub (github.com/abir-ibne-jafor/lead-intake-api-sample), dependency-free TypeScript, 11 tests.
 - PostKori is his live social media scheduler (postkori.onrender.com): 19 connectable platforms including Facebook Page, Instagram, Threads, TikTok, LinkedIn, YouTube, Telegram, Discord, Bluesky and Mastodon, with calendar scheduling, approvals, analytics, public API and MCP. Meta/TikTok use the user's own app token; other people's accounts need platform review. Its source code is private.
-- He founded Colied (colied.vercel.app), a custom software company building web apps, AI automation, product design, cloud infrastructure, and support for teams stuck with spreadsheets and double data entry. Colied offers fixed pricing up front, weekly working builds, client ownership of code and data, and post-launch support. He also built Colied's AI lead-outreach automation.
 - At Kathgolap Agency he works in management and marketing and contributed to its e-commerce platform; he was not its sole developer.
 - Services: web development, AI automation, internal tools/dashboards, and AI-assisted MVPs.
 - Process: plan the spec, direct AI coding agents, review every diff, test live flows, then ship.
@@ -35,7 +35,7 @@ const TOPICS = [
   {
     keywords: ["postkori", "built", "project", "portfolio", "shipped", "scheduler", "automation", "case study"],
     answer:
-      "My flagship live product is PostKori, a social media scheduler for 19 platforms (postkori.onrender.com, 93/93 tests). I also built Colied's AI lead-outreach automation, Business Hub, a live multi-vendor store with SSLCommerz sandbox checkout, the Kathgolap AI Business Manager (local-LLM backend, 866 tests), and a public Lead Intake API code sample on GitHub. Case studies for each are on this page.",
+      "In order: Colied's AI lead-outreach automation; the Kathgolap AI Business Manager (local-LLM backend, 866 tests); Colied, my custom software company (colied.vercel.app); a public Lead Intake API code sample on GitHub; PostKori, a live social media scheduler for 19 platforms (postkori.onrender.com, 93/93 tests); and Business Hub, a live multi-vendor store with SSLCommerz sandbox checkout. Case studies are on this page.",
   },
   {
     keywords: ["service", "offer", "do for", "help with", "build for"],
