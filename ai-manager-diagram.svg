@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Architecture diagram of Kathgolap AI Business Manager">
+<rect width="1200" height="630" fill="#0b0a11"/>
+<text x="60" y="70" fill="#eceaf4" font-family="sans-serif" font-size="34" font-weight="700">Kathgolap AI Business Manager</text>
+<text x="60" y="105" fill="#a6a3ba" font-family="sans-serif" font-size="18">Architecture diagram — not a live screenshot. No private data shown.</text>
+<g font-family="sans-serif" font-size="20" fill="#eceaf4">
+<g><rect x="60" y="190" width="240" height="110" rx="16" fill="#17142a" stroke="#9787f8"/><text x="85" y="240" font-weight="700">Lead pipeline</text><text x="85" y="272" fill="#a6a3ba" font-size="16">discovery · dedup · enrichment</text></g>
+<g><rect x="380" y="190" width="240" height="110" rx="16" fill="#17142a" stroke="#9787f8"/><text x="405" y="240" font-weight="700">Master controller</text><text x="405" y="272" fill="#a6a3ba" font-size="16">backend validates every step</text></g>
+<g><rect x="700" y="190" width="240" height="110" rx="16" fill="#17142a" stroke="#9787f8"/><text x="725" y="240" font-weight="700">Local LLM gateway</text><text x="725" y="272" fill="#a6a3ba" font-size="16">Ollama qwen3:4b · $0 cost guard</text></g>
+<g><rect x="380" y="380" width="240" height="110" rx="16" fill="#12101d" stroke="#6555e8"/><text x="405" y="430" font-weight="700">Provider manager</text><text x="405" y="462" fill="#a6a3ba" font-size="16">quota-aware fallback · history</text></g>
+<g><rect x="700" y="380" width="240" height="110" rx="16" fill="#12101d" stroke="#6555e8"/><text x="725" y="430" font-weight="700">Status dashboard</text><text x="725" y="462" fill="#a6a3ba" font-size="16">system status API · read-only panels</text></g>
+<g><rect x="60" y="380" width="240" height="110" rx="16" fill="#12101d" stroke="#6555e8"/><text x="85" y="430" font-weight="700">Approval gates</text><text x="85" y="462" fill="#a6a3ba" font-size="16">drafts only · no auto-send/pay</text></g>
+</g>
+<g stroke="#9787f8" stroke-width="3" fill="none"><path d="M300 245 H380"/><path d="M620 245 H700"/><path d="M500 300 V380"/><path d="M620 435 H700"/><path d="M380 435 H300"/></g>
+<text x="60" y="575" fill="#a6a3ba" font-family="sans-serif" font-size="16">Implemented + tested (866 tests, 2026-12-01) · staging-verified locally · production owner-gated</text>
+</svg>
