@@ -1,4 +1,4 @@
-:HL["/ahkamul_hoque_abir/_next/static/chunks/3bm7qd4hsc4e3.css","style"]
+:HL["/ahkamul_hoque_abir/_next/static/chunks/1j2-gl6b18j01.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"n6R6G-L57lgiI09YRt97_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dypzFFUdrkRj5Uh_Cj5fp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
