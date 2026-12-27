@@ -1,5 +1,5 @@
-:HL["/ahkamul_hoque_abir/_next/static/chunks/3liye301h5fiw.css","style"]
+:HL["/ahkamul_hoque_abir/_next/static/chunks/2ffic5pbb2744.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"kathgolap-ai-manager","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":96,"c":"$Q2"}]]
-0:{"b":"-16RbwaYJT4EaCSbP-JFc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"5U1jFW4frOl2mtE6U4Nda","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
