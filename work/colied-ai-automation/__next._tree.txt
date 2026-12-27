@@ -1,5 +1,5 @@
-:HL["/ahkamul_hoque_abir/_next/static/chunks/3cd-cj52y7kxr.css","style"]
+:HL["/ahkamul_hoque_abir/_next/static/chunks/1iw1bati1_3ax.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"colied-ai-automation","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":96,"c":"$Q2"}]]
-0:{"b":"pQTPmVdob1GVfgedewKSc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"LszfwpBWqA96qSCzpi9sB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
