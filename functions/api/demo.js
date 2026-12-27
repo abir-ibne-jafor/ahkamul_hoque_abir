@@ -27,7 +27,7 @@ Facts:
 - Process: plan the spec, direct AI coding agents, review every diff, test live flows, then ship.
 - Skills/stack: AI coding agents, Next.js, React, TypeScript, Tailwind CSS, Express, MongoDB, NestJS, Prisma, Supabase, Python, local-LLM automation, Render and Cloudflare deploys, rapid prototyping.
 - Background before software: 7+ years across education/academic mentoring, operations, and marketing. His BBA studies were not completed; never claim he has a completed degree.
-- Pricing depends on scope; through Colied he quotes a fixed price up front after a short call. For a quote, visitors should email ahkamulhoqueabir@gmail.com with what they want to build.`;
+- Pricing depends on scope; he quotes a fixed price up front after a short call. For a quote, visitors should email ahkamulhoqueabir@gmail.com with what they want to build.`;
 
 // --- Knowledge-base fallback (mirrors lib/demo.ts; duplicated because a
 // Pages Function cannot import the Next.js TypeScript source) ---
@@ -35,12 +35,12 @@ const TOPICS = [
   {
     keywords: ["postkori", "built", "project", "portfolio", "shipped", "scheduler", "automation", "case study"],
     answer:
-      "In order: Colied's AI lead-outreach automation; the Kathgolap AI Business Manager (local-LLM backend, 866 tests); Colied, my custom software company (colied.vercel.app); a public Lead Intake API code sample on GitHub; PostKori, a live social media scheduler for 19 platforms (postkori.onrender.com, 93/93 tests); and Business Hub, a live multi-vendor store with SSLCommerz sandbox checkout. Case studies are on this page.",
+      "In order: Colied's AI lead-outreach automation; the Kathgolap AI Business Manager (local-LLM backend, 866 tests); Colied, a custom software company (colied.vercel.app); a public Lead Intake API code sample on GitHub; PostKori, a live social media scheduler for 19 platforms (postkori.onrender.com, 93/93 tests); and Business Hub, a live multi-vendor store with SSLCommerz sandbox checkout. Case studies are on this page.",
   },
   {
     keywords: ["service", "offer", "do for", "help with", "build for"],
     answer:
-      "Web development, AI automation, internal tools/dashboards, and AI-assisted MVPs. Through Colied: fixed pricing up front, weekly working builds, you own the code and data, post-launch support.",
+      "Web development, AI automation, internal tools/dashboards, and AI-assisted MVPs. Fixed pricing up front, weekly working builds, you own the code and data, post-launch support.",
   },
   {
     keywords: ["agent", "process", "workflow", "how do you work", "method"],
@@ -60,7 +60,7 @@ const TOPICS = [
   {
     keywords: ["colied", "company", "agency"],
     answer:
-      "Colied is my custom software company (colied.vercel.app) — web apps, AI automation, product design, cloud, and support for teams stuck with spreadsheets and double data entry.",
+      "Colied is a custom software company (colied.vercel.app) — web apps, AI automation, product design, cloud, and support for teams stuck with spreadsheets and double data entry.",
   },
   {
     keywords: ["cv", "resume", "download"],
@@ -69,12 +69,12 @@ const TOPICS = [
   {
     keywords: ["price", "cost", "rate", "charge", "budget", "how much"],
     answer:
-      "Pricing depends on scope. Through Colied I quote a fixed price up front after a short call — email ahkamulhoqueabir@gmail.com with what you want to build.",
+      "Pricing depends on scope. I quote a fixed price up front after a short call — email ahkamulhoqueabir@gmail.com with what you want to build.",
   },
   {
     keywords: ["who", "about", "name", "background", "where"],
     answer:
-      "I'm Ahkamul Hoque Abir, a full-stack developer from Chittagong, Bangladesh, working with an AI-assisted workflow, and founder of Colied. Before software I spent years in education, operations, and marketing.",
+      "I'm Ahkamul Hoque Abir, a full-stack developer from Chittagong, Bangladesh, working with an AI-assisted workflow, building custom software and AI automation. Before software I spent years in education, operations, and marketing.",
   },
 ];
 
