@@ -26,7 +26,7 @@ Facts:
 - Services: web development, AI automation, internal tools/dashboards, and AI-assisted MVPs.
 - Process: plan the spec, direct AI coding agents, review every diff, test live flows, then ship.
 - Skills/stack: AI coding agents, Next.js, React, TypeScript, Tailwind CSS, Express, MongoDB, NestJS, Prisma, Supabase, Python, local-LLM automation, Render and Cloudflare deploys, rapid prototyping.
-- Background before software: 7+ years across education/academic mentoring, operations, and marketing. His BBA studies were not completed; never claim he has a completed degree.
+- Background before software: operations, management, and marketing. His BBA studies were not completed; never claim he has a completed degree.
 - Pricing depends on scope; he quotes a fixed price up front after a short call. For a quote, visitors should email ahkamulhoqueabir@gmail.com with what they want to build.`;
 
 // --- Knowledge-base fallback (mirrors lib/demo.ts; duplicated because a
@@ -74,7 +74,7 @@ const TOPICS = [
   {
     keywords: ["who", "about", "name", "background", "where"],
     answer:
-      "I'm Ahkamul Hoque Abir, a full-stack developer from Chittagong, Bangladesh, working with an AI-assisted workflow, building custom software and AI automation. Before software I spent years in education, operations, and marketing.",
+      "I'm Ahkamul Hoque Abir, a full-stack developer from Chittagong, Bangladesh, working with an AI-assisted workflow, building custom software and AI automation. Before software I spent years in operations, management, and marketing.",
   },
 ];
 
