@@ -1,5 +1,5 @@
-:HL["/ahkamul_hoque_abir/_next/static/chunks/05zojkkwycsar.css","style"]
+:HL["/ahkamul_hoque_abir/_next/static/chunks/2k55cv4mvamgy.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"business-hub","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":96,"c":"$Q2"}]]
-0:{"b":"JQBZ8shQfgZwXJYcw1Ffd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"23wDCnR7gWs-cxVj6UAN9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
