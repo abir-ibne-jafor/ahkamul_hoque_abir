@@ -1,4 +1,3 @@
-:HL["/ahkamul_hoque_abir/_next/static/chunks/0cj4khaqrgoax.css","style"]
-:HL["/ahkamul_hoque_abir/abir.jpg","image",{"fetchPriority":"high"}]
+:HL["/ahkamul_hoque_abir/_next/static/chunks/15gj7ys6k9dwk.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"tyuZJb0qCLvq9kN_9FQtz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"uytZqVW4_jAq6_-ex1KGb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
