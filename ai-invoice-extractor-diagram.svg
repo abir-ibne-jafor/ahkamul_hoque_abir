@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#0f172a"/><text x="60" y="90" font-family="sans-serif" font-size="44" font-weight="bold" fill="#e2e8f0">AI Invoice Extractor</text><text x="60" y="135" font-family="sans-serif" font-size="24" fill="#94a3b8">Invoice image / PDF → structured fields → Excel</text>
+<g font-family="sans-serif" font-size="26" fill="#e2e8f0" text-anchor="middle">
+<rect x="60" y="240" width="220" height="130" rx="16" fill="#1e293b" stroke="#8b5cf6"/><text x="170" y="300">Upload</text><text x="170" y="335" font-size="20" fill="#94a3b8">image / PDF</text>
+<text x="315" y="315" fill="#8b5cf6">→</text>
+<rect x="350" y="240" width="220" height="130" rx="16" fill="#1e293b" stroke="#8b5cf6"/><text x="460" y="300">FastAPI</text><text x="460" y="335" font-size="20" fill="#94a3b8">Python backend</text>
+<text x="605" y="315" fill="#8b5cf6">→</text>
+<rect x="640" y="240" width="220" height="130" rx="16" fill="#1e293b" stroke="#8b5cf6"/><text x="750" y="300">LLM API</text><text x="750" y="335" font-size="20" fill="#94a3b8">field extraction</text>
+<text x="895" y="315" fill="#8b5cf6">→</text>
+<rect x="930" y="240" width="220" height="130" rx="16" fill="#1e293b" stroke="#8b5cf6"/><text x="1040" y="300">Excel</text><text x="1040" y="335" font-size="20" fill="#94a3b8">openpyxl .xlsx</text></g>
+<text x="60" y="480" font-family="sans-serif" font-size="22" fill="#94a3b8">Vendor · invoice no. · dates · subtotal · tax · total · line items</text>
+<text x="60" y="530" font-family="sans-serif" font-size="20" fill="#64748b">No API key configured → empty fields with a note, never guessed values.</text></svg>
