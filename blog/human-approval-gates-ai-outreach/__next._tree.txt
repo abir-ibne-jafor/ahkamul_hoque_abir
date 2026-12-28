@@ -1,6 +1,6 @@
-:HL["/ahkamul_hoque_abir/_next/static/chunks/32bs9jnm3rr4b.css","style"]
+:HL["/ahkamul_hoque_abir/_next/static/chunks/1_wpkvxzypw0u.css","style"]
 :HL["/ahkamul_hoque_abir/colied-automation-screenshot.svg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"human-approval-gates-ai-outreach","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"xs2brcvb5Ndk2xLGY11FB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"10lBVNYXELlr3szytLW0w","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

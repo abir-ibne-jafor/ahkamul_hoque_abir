@@ -1,3 +1,3 @@
-:HL["/ahkamul_hoque_abir/_next/static/chunks/32bs9jnm3rr4b.css","style"]
+:HL["/ahkamul_hoque_abir/_next/static/chunks/1_wpkvxzypw0u.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"xs2brcvb5Ndk2xLGY11FB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"10lBVNYXELlr3szytLW0w","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
