@@ -1,0 +1,4 @@
+:HL["/ahkamul_hoque_abir/_next/static/chunks/31_p9dco30i0r.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"colied-privacy","h":96,"c":"$Q2"}]]
+0:{"b":"MpGODI7LEQqdlDb9t75cZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
